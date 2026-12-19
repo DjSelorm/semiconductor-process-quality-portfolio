@@ -1,12 +1,12 @@
-# Skills and tools demonstrated
+# Skills and tools to demonstrate
 
-| Competency | Portfolio evidence | Tooling |
+| Competency | Planned portfolio evidence | Potential tooling |
 |---|---|---|
-| Process integration | Representative nMOS sequence, interfaces, thermal-budget and defect discussion | Process flow diagram, process-step table |
-| Materials and characterization | Relating oxide, silicon, polysilicon, dielectric and metal properties to electrical tests | C–V, I–V, ellipsometry, profilometry, microscopy (proposed methods) |
-| SPC and quality | Subgroup X̄-R chart, stability signals, Pareto counts, investigation / CAPA logic | pandas, NumPy, Matplotlib; JMP-equivalent workflow described |
-| DOE and modeling | 2³ factorial with replicate runs, coded terms, ANOVA, regression and constraint-aware screening | pandas, statsmodels, Matplotlib |
+| Process integration | Representative device flow, interfaces, thermal-budget and defect discussion | Process flow diagram, process-step table |
+| Materials and characterization | Relating oxide, silicon, polysilicon, dielectric and metal properties to electrical tests | C–V, I–V, ellipsometry, profilometry, microscopy (as applicable) |
+| SPC and quality | Subgroup charts, stability signals, Pareto prioritization, investigation / CAPA logic | pandas, NumPy, Matplotlib; JMP-oriented workflow where available |
+| DOE and modeling | Factorial design, main effects and interactions, ANOVA/regression, constraint-aware recommendation | pandas, statsmodels, Matplotlib |
 | Reproducibility | Versioned inputs, data dictionaries, scripts, notebooks, environment files | Python, Jupyter, Git |
 | Quality systems | Process approach, evidence-based decisions, improvement, documented corrective action | ISO 9001 concepts; no certification claim |
 
-This describes evidence included in the repository, not a claim of professional experience or formal qualification. JMP is referenced as a possible commercial tool, but the included calculations use open-source Python.
+This is a roadmap, not a claim of professional experience, formal qualification, software access, or demonstrated proficiency. Update it to reflect completed and verifiable work.

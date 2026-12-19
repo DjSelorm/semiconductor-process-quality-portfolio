@@ -1,27 +1,16 @@
 # Project 03 · DOE and process improvement
 
-A simulated 2³ factorial etch study demonstrates factor coding, main effects, interactions, ANOVA/regression, response trade-offs, constraints, and FMEA. The response data are constructed for teaching and must not be interpreted as physical etch performance.
+**Status: scaffold only.** This project is reserved for an owner-designed semiconductor etch or thin-film deposition experiment and its analysis. No dataset, analysis, figures, or results are included yet.
 
-## Run
+## Planned investigation
 
-From the repository root:
+Define the objective, factors and levels, responses, constraints, randomization/blocking, and experimental design before collecting or simulating data. Analyze main effects and interactions, use ANOVA/regression with model diagnostics, evaluate constrained trade-offs, propose confirmation work, and document a simple FMEA.
 
-```bash
-python project_03_doe_process_improvement/scripts/analyze_doe.py
-```
+## Suggested contents
 
-Reads `data/etch_doe.csv`; prints model summaries and writes main-effects and interaction plots into `figures/`. Open [`notebooks/doe_analysis.ipynb`](notebooks/doe_analysis.ipynb) for an interactive run. The report gives the constrained example recommendation and caveats.
+- `data/`: approved study data, a data dictionary, and design metadata.
+- `scripts/` and `notebooks/`: reproducible analysis and execution instructions.
+- `figures/`: labeled plots from the analysis.
+- `reports/`: design rationale, methods, results, model checks, limitations, recommendation, and FMEA.
 
-## Design
-
-A full factorial crosses three coded factors at low/high settings with three replicates per combination (24 runs). Factors are RF power, chamber pressure, and gas flow. Responses are etch rate, selectivity, and across-wafer nonuniformity. The dataset dictionary contains units, factor ranges, synthetic-generation note, and the response constraints used solely for this case study.
-
-The model includes main effects and all two-factor interactions. With only two levels, curvature is not estimable; the experiment cannot establish a continuous optimum or robustness beyond the tested region. A confirmation experiment and center points would be appropriate next steps in a real, approved study.
-
-## Report and software
-
-- [Dataset](data/etch_doe.csv) and [dictionary](data/data_dictionary.md)
-- [Analysis script](scripts/analyze_doe.py)
-- [DOE report, constraints, recommendation, and FMEA](reports/doe_report.md)
-
-JMP equivalent: define a custom full factorial, randomize run order, fit a Standard Least Squares model with factor/interaction terms, inspect residuals and ANOVA, then use prediction/contour profilers subject to constraints. Python analysis is included for reproducibility; no JMP software is required or claimed.
+Do not treat a two-level screening design as proof of curvature or a continuous optimum. If simulated data are used, label them prominently and document how they were generated. No process settings in this scaffold are operating instructions.
