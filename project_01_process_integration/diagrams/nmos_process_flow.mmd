@@ -1,0 +1,21 @@
+flowchart TD
+  A[Incoming p-type Si wafer<br/>ID, orientation, resistivity] --> B[Incoming inspection<br/>particles, flatness, thickness]
+  B --> C[Clean and surface preparation<br/>wet clean / dehydration]
+  C --> D[Isolation definition<br/>lithography + etch / field dielectric]
+  D --> E[Well and channel engineering<br/>lithography + ion implantation]
+  E --> F[Gate dielectric formation<br/>thermal SiO2 in baseline example]
+  F --> G[Gate conductor deposition<br/>polysilicon CVD]
+  G --> H[Gate lithography and etch<br/>CD / profile control]
+  H --> I[Source / drain implants<br/>self-aligned to gate]
+  I --> J[Activation anneal<br/>dopant activation / diffusion control]
+  J --> K[Interlayer dielectric deposition<br/>CVD oxide]
+  K --> L[Contact lithography and etch]
+  L --> M[Contact / interconnect metallisation<br/>barrier + conductor, pattern or fill]
+  M --> N[Passivation and pad opening]
+  N --> O[Wafer probe and electrical test<br/>I-V, leakage, threshold, yield map]
+  O --> P[Review, disposition, feedback]
+  D -. pattern defects / isolation leakage .-> Q[Inline inspection + electrical monitors]
+  F -. thickness / interface traps .-> Q
+  H -. CD / overlay / residue .-> Q
+  I -. dose / energy / lateral diffusion .-> Q
+  M -. contact resistance / opens .-> Q

@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated analysis output (uncomment if you do not want to track figures)
+# project_02_spc_quality_analysis/figures/*.png
+# project_03_doe_process_improvement/figures/*.png
