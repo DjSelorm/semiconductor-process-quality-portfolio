@@ -1,53 +1,72 @@
-# Semiconductor Process & Quality Engineering Portfolio
+# Semiconductor Process & Quality Portfolio
 
-A portfolio scaffold for documenting semiconductor manufacturing, materials engineering, process integration, statistical process control, quality engineering, and design of experiments. Its intended audience includes recruiters and technical reviewers for entry-level process, integration, equipment, yield, quality, and failure-analysis roles.
+This repository is a semiconductor manufacturing analytics portfolio focused on process understanding, wafer quality, defect analysis, and data-driven process improvement. It combines semiconductor process concepts with Python-based exploratory analysis and statistical methods to demonstrate skills relevant to manufacturing engineering, process engineering, quality engineering, and semiconductor data analysis.
 
-## Engineering focus
+## Background
 
-The portfolio is organized around the engineering chain **process conditions → material/device structure → measured properties → manufacturing performance**. The project directories define a progression from process understanding to quality analysis and process improvement. Project-specific datasets, analyses, findings, and experience claims are intentionally left for the owner to add and verify.
+I am a Materials Engineering graduate student transitioning into semiconductor manufacturing and process engineering. My interests include process conditions, material properties, wafer fabrication, defect mechanisms, and the use of data analysis to evaluate manufacturing quality and process variation.
 
-> **Evidence integrity:** No experimental results, industrial experience, certifications, or JMP usage are claimed here. Add only data you are authorized to share, clearly state its source, and label simulated data as simulated.
+The projects in this repository are educational applications of semiconductor engineering concepts. Simulated datasets and representative process descriptions are not presented as industrial manufacturing records or experimental results.
 
-## Portfolio objectives
+## Technical focus
 
-- Describe a silicon MOSFET or diode manufacturing flow and connect unit processes to materials, structures, defects, and electrical behavior.
-- Apply SPC and quality methods to a documented semiconductor manufacturing dataset.
-- Plan and analyze a DOE with clear factors, responses, constraints, assumptions, and confirmation steps.
-- Present evidence and limitations reproducibly without overstating conclusions.
+- Semiconductor manufacturing and process integration
+- Wafer process parameters and defect monitoring
+- Process quality and manufacturing variation
+- Defect analysis and correlation analysis
+- Python-based data analysis
+- Pandas, NumPy, and Matplotlib
+- Statistical summaries and Z-score-based outlier detection
 
-## Project roadmap
+## Project directory
 
-| Project | Focus | Planned deliverables |
+| Project | Description | README |
 |---|---|---|
-| [01 · Process integration](project_01_process_integration/README.md) | Representative planar nMOS flow, materials, process controls, and process–structure–property–performance links | Process-flow diagram, step reference, characterization matrix, technical report |
-| [02 · SPC and quality](project_02_spc_quality_analysis/README.md) | Process variation, stability, control charts, Pareto analysis, and root-cause / corrective-action logic | Owner-supplied dataset, data dictionary, reproducible analysis, plots, conclusions |
-| [03 · DOE and improvement](project_03_doe_process_improvement/README.md) | Factorial design, main effects, interactions, ANOVA/regression, optimization, and FMEA | Owner-supplied study data, analysis, process-window rationale, improvement actions |
+| [Project 00 · Semi Manufacturing Analytics](project_00_Semiconductor_DataBot/) | Python analysis of a synthetic wafer dataset, including defect rates, process distributions, parameter comparisons, correlations, and temperature outliers | [Project README](project_00_Semiconductor_DataBot/Semiconductor_DataBot/README.md) |
+| [Project 01 · Process integration](project_01_process_integration/) | Representative planar nMOS process flow and process–structure–property–performance discussion | [Project README](project_01_process_integration/README.md) |
+| [Project 02 · SPC and quality analysis](project_02_spc_quality_analysis/) | Planned project scaffold for process variation, control charts, Pareto analysis, and quality investigation | [Project README](project_02_spc_quality_analysis/README.md) |
+| [Project 03 · DOE and process improvement](project_03_doe_process_improvement/) | Planned project scaffold for factorial studies, process optimization, and evidence-based improvement | [Project README](project_03_doe_process_improvement/README.md) |
 
-Projects 02 and 03 currently contain organizational placeholders only: no datasets, analysis scripts, notebooks, figures, or results have been added.
+## Technologies and tools
 
-## Methods and tools to document
+| Category | Tools and methods |
+|---|---|
+| Programming | Python |
+| Data analysis | Pandas, NumPy |
+| Visualisation | Matplotlib |
+| Statistical analysis | Descriptive statistics, correlation analysis, Z-scores |
+| Manufacturing analysis | Process-step distributions, defect rates, parameter comparisons |
+| Environment | Python virtual environments, pip, Conda environment configuration |
+| Engineering topics | Semiconductor process integration, defect mechanisms, SPC concepts, DOE concepts |
 
-Potential methods include JMP-oriented statistical workflows, SPC, ANOVA, regression, factorial DOE, ISO 9001 quality-management concepts, Lean Six Sigma problem-solving, and Python. The repository is prepared for Python-based analysis with pandas, NumPy, Matplotlib, SciPy, statsmodels, and Jupyter. Listing a tool here describes the intended toolkit, not proof of proficiency, certification, or access to commercial software.
+Additional analytical dependencies are listed in [`requirements.txt`](requirements.txt).
+
+## Engineering and analytical skills demonstrated
+
+- Relating wafer process parameters to defect indicators
+- Inspecting and summarising structured manufacturing data
+- Evaluating missing values and numeric distributions
+- Comparing process outcomes across manufacturing steps
+- Identifying relationships between process variables and defect labels
+- Comparing process parameter distributions for defective and non-defective wafers
+- Producing clear tables and charts for technical interpretation
+- Applying basic statistical checks, including Z-score outlier detection
+- Separating verified analysis from assumptions and limitations
+- Documenting reproducible workflows for technical review
 
 ## Repository guide
 
-- [`docs/portfolio_overview.md`](docs/portfolio_overview.md) — scope and evidence boundaries.
-- [`docs/technical_references.md`](docs/technical_references.md) — references for future technical write-ups.
-- [`docs/skills_and_tools.md`](docs/skills_and_tools.md) — competencies the portfolio is intended to demonstrate.
-- Project READMEs describe planned content and repository organization.
-- [`requirements.txt`](requirements.txt) and [`environment.yml`](environment.yml) provide a starting Python environment.
+- [`docs/portfolio_overview.md`](docs/portfolio_overview.md) — portfolio scope and evidence boundaries.
+- [`docs/skills_and_tools.md`](docs/skills_and_tools.md) — engineering competencies represented by the portfolio.
+- [`docs/technical_references.md`](docs/technical_references.md) — technical references for future project work.
+- [`requirements.txt`](requirements.txt) — Python dependencies.
+- [`environment.yml`](environment.yml) — Conda environment configuration.
 
-## Results and provenance
+## Data and evidence policy
 
-No SPC or DOE findings are reported yet. Add results only after supplying and analyzing the underlying data. Each future project should document data provenance, units, sampling, assumptions, method, validation, limitations, and reproducibility instructions. Do not publish proprietary, confidential, or personally identifying information.
+No industrial dataset, proprietary process recipe, fab yield result, certification, or professional manufacturing experience is claimed in this repository unless separately and explicitly documented. Where synthetic data are used, they are identified as generated examples rather than observed manufacturing outcomes.
 
-## References and data acknowledgement
-
-General technical references are listed in [`docs/technical_references.md`](docs/technical_references.md). No external dataset is currently included. When adding public or experimental data, cite its source and terms; when adding simulated data, explain the generation method and mark it clearly as synthetic.
-
-## Disclaimer
-
-This repository is a portfolio scaffold and educational reference. The conceptual process descriptions are not qualified recipes, operating instructions, or process-of-record documentation. Any future data and conclusions must be interpreted within their stated provenance and limitations. Validate engineering decisions with appropriate domain experts, safety controls, and experiments.
+The process descriptions and demonstrations are educational. Engineering decisions must be validated with qualified domain experts, approved process documentation, appropriate safety controls, and experimental or production data.
 
 ## License
 
